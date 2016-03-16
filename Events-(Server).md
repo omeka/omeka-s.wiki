@@ -189,6 +189,18 @@ Triggered after add page markup.
 
 Triggered after edit page markup.
 
+## view.add.form.after
+
+* **services**: The service locator.
+
+Triggered after add page form markup, within the form.
+
+## view.edit.form.after
+
+* **services**: The service locator.
+
+Triggered after edit page form markup, within the form.
+
 ## view.add.section_nav
 
 * **services**: The service locator.
