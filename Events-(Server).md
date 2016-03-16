@@ -194,14 +194,14 @@ Triggered after edit page markup.
 * **services**: The service locator.
 * **section_nav**: An array of section navigation labels, keyed by section ID.
 
-Triggered when creating the section navigation for add pages. To add a section navigation item, modify the **section_nav** parameter and set it back to the event using `$event->setParam('section_nav', $sectionNav)`.
+Triggered when creating the section navigation for add pages. To add a section navigation item, modify the **section_nav** parameter and set it back to the event using `setParam('section_nav', $sectionNav)`.
 
 ## view.edit.section_nav
 
 * **services**: The service locator.
 * **section_nav**: An array of section navigation labels, keyed by section ID.
 
-Triggered when creating the section navigation for edit pages. To add a section navigation item, modify the **section_nav** parameter and set it back to the event using `$event->setParam('section_nav', $sectionNav)`.
+Triggered when creating the section navigation for edit pages. To add a section navigation item, modify the **section_nav** parameter and set it back to the event using `setParam('section_nav', $sectionNav)`.
 
 # Miscellaneous Events
 
