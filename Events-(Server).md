@@ -5,7 +5,7 @@ $sharedEventManager->attach(
     'Omeka\Api\Adapter\ItemAdapter',
     'api.create.post',
     function (\Zend\EventManager\Event $event) {
-        $response = $this->getParam('response');
+        $response = $event->getParam('response');
         $item = $response->getContent();
         // do something
     }
