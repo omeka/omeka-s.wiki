@@ -76,23 +76,23 @@ Triggered anytime an adapter attempts to find an entity.
 
 Triggered during the API `read` and `delete` operations, after an entity is found.
 
-## api.validate.data.pre
+## api.hydrate.pre
 
 * **services**: The service locator.
 * **entity**: The un-hydrated entity.
 * **request**: The API request.
 * **errorStore**: The error store.
 
-Triggered during the API `create`, `batch_create`, and `update` operations, before entity hydration.
+Triggered during the API `create`, `batch_create`, and `update` operations, before validating the request and before entity hydration.
 
-## api.validate.entity.pre
+## api.hydrate.post
 
 * **services**: The service locator.
 * **entity**: The hydrated entity.
 * **request**: The API request.
 * **errorStore**: The error store.
 
-Triggered during the API `create`, `batch_create`, and `update` operations, after entity hydration.
+Triggered during the API `create`, `batch_create`, and `update` operations, after entity hydration and before validating the entity.
 
 # Doctrine Lifecycle Events
 
