@@ -201,6 +201,13 @@ Triggered after add page form markup, within the form.
 
 Triggered after edit page form markup, within the form.
 
+## view.show.section_nav
+
+* **services**: The service locator.
+* **section_nav**: An array of section navigation labels, keyed by section ID.
+
+Triggered when creating the section navigation for show pages. To add a section navigation item, modify the **section_nav** parameter and set it back to the event using `setParam('section_nav', $sectionNav)`.
+
 ## view.add.section_nav
 
 * **services**: The service locator.
