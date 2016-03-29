@@ -20,14 +20,12 @@ All classes that extend `Omeka\Api\Adapter\AbstractAdapter` trigger these events
 
 ## api.execute.pre
 
-* **services**: The service locator.
 * **request**: The API request.
 
 Triggered before executing any API operation.
 
 ## api.execute.post
 
-* **services**: The service locator.
 * **request**: The API request.
 * **response**: The API response.
 
@@ -35,14 +33,12 @@ Triggered after executing any API operation. Does not trigger if a non-validatio
 
 ## api.*.pre
 
-* **services**: The service locator.
 * **request**: The API request.
 
 Triggered before executing a particular API operation. Replace the asterisk with one of the following operations: `search`, `create`, `batch_create`, `read`, `update`, or `delete`.
 
 ## api.*.post
 
-* **services**: The service locator.
 * **request**: The API request.
 * **response**: The API response.
 
@@ -54,7 +50,6 @@ All classes that extend `Omeka\Api\Adapter\AbstractEntityAdapter` trigger these 
 
 ## api.search.query
 
-* **services**: The service locator.
 * **queryBuilder**: The Doctrine query builder.
 * **request**: The API request.
 
@@ -62,7 +57,6 @@ Triggered during an API `search` operation, after the adapter builds the initial
 
 ## api.find.query
 
-* **services**: The service locator.
 * **queryBuilder**: The Doctrine query builder.
 * **request**: The API request.
 
@@ -70,7 +64,6 @@ Triggered anytime an adapter attempts to find an entity.
 
 ## api.find.post
 
-* **services**: The service locator.
 * **entity**: The found entity.
 * **request**: The API request.
 
@@ -78,7 +71,6 @@ Triggered during the API `read` and `delete` operations, after an entity is foun
 
 ## api.hydrate.pre
 
-* **services**: The service locator.
 * **entity**: The un-hydrated entity.
 * **request**: The API request.
 * **errorStore**: The error store.
@@ -87,7 +79,6 @@ Triggered during the API `create`, `batch_create`, and `update` operations, befo
 
 ## api.hydrate.post
 
-* **services**: The service locator.
 * **entity**: The hydrated entity.
 * **request**: The API request.
 * **errorStore**: The error store.
@@ -100,37 +91,25 @@ All classes that implement `Omeka\Entity\EntityInterface` trigger these events. 
 
 ## entity.remove.pre
 
-* **services**: The service locator.
-
 See the `preRemove` lifecycle event.
 
 ## entity.remove.post
-
-* **services**: The service locator.
 
 See the `postRemove` lifecycle event.
 
 ## entity.persist.pre
 
-* **services**: The service locator.
-
 See the `prePersist` lifecycle event.
 
 ## entity.persist.post
-
-* **services**: The service locator.
 
 See the `postPersist` lifecycle event.
 
 ## entity.update.pre
 
-* **services**: The service locator.
-
 See the `preUpdate` lifecycle event.
 
 ## entity.update.post
-
-* **services**: The service locator.
 
 See the `postUpdate` lifecycle event.
 
@@ -140,7 +119,6 @@ Use the event's `getTarget()` to get the representation object.
 
 ## rep.resource.json
 
-* **services**: The service locator.
 * **jsonLd**: The JSON-LD array.
 
 All classes that extend `Omeka\Api\Representation\AbstractRepresentation` trigger this event.
@@ -161,63 +139,46 @@ The `trigger` view helper triggers these events at strategic locations within vi
 
 ## view.layout
 
-* **services**: The service locator.
-
 Triggered within a view layout.
 
 ## view.show.after
-
-* **services**: The service locator.
 
 Triggered after show page markup.
 
 ## view.browse.after
 
-* **services**: The service locator.
-
 Triggered after browse page markup.
 
 ## view.add.after
-
-* **services**: The service locator.
 
 Triggered after add page markup.
 
 ## view.edit.after
 
-* **services**: The service locator.
-
 Triggered after edit page markup.
 
 ## view.add.form.after
-
-* **services**: The service locator.
 
 Triggered after add page form markup, within the form.
 
 ## view.edit.form.after
 
-* **services**: The service locator.
-
 Triggered after edit page form markup, within the form.
 
 ## view.show.section_nav
 
-* **services**: The service locator.
 * **section_nav**: An array of section navigation labels, keyed by section ID.
 
 Triggered when creating the section navigation for show pages. To add a section navigation item, modify the **section_nav** parameter and set it back to the event using `setParam('section_nav', $sectionNav)`.
 
 ## view.add.section_nav
 
-* **services**: The service locator.
 * **section_nav**: An array of section navigation labels, keyed by section ID.
 
 Triggered when creating the section navigation for add pages. To add a section navigation item, modify the **section_nav** parameter and set it back to the event using `setParam('section_nav', $sectionNav)`.
 
 ## view.edit.section_nav
 
-* **services**: The service locator.
 * **section_nav**: An array of section navigation labels, keyed by section ID.
 
 Triggered when creating the section navigation for edit pages. To add a section navigation item, modify the **section_nav** parameter and set it back to the event using `setParam('section_nav', $sectionNav)`.
@@ -226,14 +187,12 @@ Triggered when creating the section navigation for edit pages. To add a section 
 
 ## site_settings.form
 
-* **services**: The service locator.
 * **form**: The site settings form.
 
 Triggered in the site admin settings action. Use the event's `getTarget()` to get the controller object.
 
 ## service.registered_names
 
-* **services**: The service locator.
 * **registered_names**: An array of registered names.
 
 Triggered when getting the registered names of certain Omeka services (using `getRegisteredNames()`). Use the event's `getTarget()` to get the service plugin manager. To filter the names, listeners may modify the `registered_names` parameter and set it back to the event.
