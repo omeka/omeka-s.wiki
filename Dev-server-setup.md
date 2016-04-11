@@ -24,5 +24,12 @@ To add logging messages in your scripts, create a `logger` object via the `Servi
 ```php
 $logger = $serviceLocator->get('Omeka\Logger');
 ```
-
 Many classes inject the `ServiceLocator`, and can return it with `$this->getServiceLocator();`
+
+To use internal assests, such as a local copy of jQuery, add this to `local.config.php`
+
+```php
+    'assets' => [
+        'use_externals' => false,
+    ],
+```
