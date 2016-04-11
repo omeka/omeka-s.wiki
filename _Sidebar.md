@@ -12,5 +12,5 @@
 * [[Mapping Omeka S to DPLA|Mapping-Omeka-S-to-DPLA]]
 * [[Modules]]
 * [[Working with SASS and CSS|Working-with-SASS-and-CSS]]
-* [[Dev server setup|Dev-server-setup]]
+* [[Development enviornment setup|Development-environment-setup]]
 
