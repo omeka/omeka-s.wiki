@@ -1,5 +1,15 @@
 To configure Omeka S for a development server, you will need to make these changes / additions.
 
+In `.htaccess` change
+
+```
+SetEnv APPLICATION_ENV "production"
+```
+to
+```
+SetEnv APPLICATION_ENV "development"
+```
+
 In `config/local.config.php`, add
 
 ```php
