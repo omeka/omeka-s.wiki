@@ -56,3 +56,15 @@ Omeka uses the following libraries, among others:
 * [EasyRdf](http://www.easyrdf.org/)
 * [PHPUnit](https://phpunit.de/)
 * [jQuery](http://jquery.com/)
+
+## Modules
+
+* [Custom Vocab](https://github.com/omeka-s-modules/CustomVocab)
+* [CSVImport](https://github.com/omeka-s-modules/CSVImport)
+* [Omeka2Importer](https://github.com/omeka-s-modules/Omeka2Importer)
+* [FedoraConnector](https://github.com/omeka-s-modules/FedoraConnector)
+* [DSpaceConnector](https://github.com/omeka-s-modules/DspaceConnector)
+* [ZoteroImport](https://github.com/omeka-s-modules/ZoteroImport)
+* [Sharing](https://github.com/omeka-s-modules/Sharing)
+* [MetadataBrowse](https://github.com/omeka-s-modules/MetadataBrowse)
+* [FileSideload](https://github.com/omeka-s-modules/FileSideload)
