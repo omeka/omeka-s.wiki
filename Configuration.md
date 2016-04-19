@@ -66,12 +66,15 @@ You can add other configuration options to this list, from [Zend's](http://frame
 
 ## file_manager
 * **store**: The file store service, responsible for managing the storage of files.
-* **thumbnailer**: The thumbnailer service, responsible for creating derivative images of files.
+* **thumbnailer**: The thumbnailer service, responsible for creating derivative images of files. Included thumbnailers are:
+  * `Omeka\File\ImageMagickThumbnailer`: The default. Uses the CLI ImageMagick `convert` command. Requires ImageMagick 6.7.5-1 or newer.
+  * `Omeka\File\ImagickThumbnailer`: Uses the ext/imagick PECL extension.
+  * `Omeka\File\GdThumbnailer`: Uses the ext/gd bundled PHP extension. A useful fallback for servers without ImageMagick installed, but much more constrained in the types of input files it can make thumbnails of. 
 * **thumbnail_types**: The types of thumbnails to create and store, including the strategy and pixels constraint.
 * **thumbnail_options**
-  * **imagemagick_dir**: The path to the directory where the ImageMagick command is. 
+  * **imagemagick_dir**: The path to the directory where the ImageMagick command is. Used by the ImageMagickThumbnailer.
   * **page**: The page from which to create a thumbnail in a multi-paged file.
-* **thumbnail_fallbacks**: A list of fallback images for files that have no thumbnail derivatives, keyd by the original file type.
+* **thumbnail_fallbacks**: A list of fallback images for files that have no thumbnail derivatives, keyed by the original file type.
 
 ## service_manager
 A list of services.
