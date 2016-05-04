@@ -14,6 +14,14 @@ Triggered in global.js after toggling from `.collapse` to `.expand`.
 
 Triggered in global.js after toggling from `.expand` to `.collapse`.
 
+## o:section-closed
+
+Triggered in global.js after closing a section via `Omeka.switchActiveSection:`.
+
+## o:section-opened
+
+Triggered in global.js after opening a section via `Omeka.switchActiveSection:`.
+
 ## o:prepare-value
 
 * **type**: The value's data type
