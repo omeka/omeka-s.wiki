@@ -15,18 +15,18 @@ MyModule/
     src/
         <library-directories-and-files>
     assets/
-        <asset-directories>/
+        <asset-directories-and files>/
     view/
         <module-namespace>/
             <controller-directories>/
-                <action-template>.phtml
+                <action-template-files>.phtml
         common/
-          mymodule-<template>.phtml
+          mymodule-<template-files>.phtml
 ```
 
 The name of the module directory (`MyModule` above) is significant. It must be a reasonably unique, concise, and descriptive name of your module in CamelCase format.
 
-The `asset` directory contains assets such as JavaScript, CSS, images, etc, usually in their own subdirectories.
+The `asset` directory contains assets such as JavaScript, CSS, and image files, usually in their own subdirectories.
 
 When using a shared directory in the `view` directory (such as `common` above) be sure to name the templates in such a way to avoid naming collisions. A good practice is to prefix the template names with the name of your plugin.
 
