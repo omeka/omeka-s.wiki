@@ -30,10 +30,6 @@ The `asset` directory contains assets such as JavaScript, CSS, and image files, 
 
 When using a shared directory in the `view` directory (such as `common` above) be sure to name the templates in such a way to avoid naming collisions. A good practice is to prefix the template names with the name of your plugin.
 
-## Module.php
-
-The Module.php file is required. It provides the methods needed to integrate your custom functionality with Omeka S.
-
 ## config/module.ini
 
 Every module must have an INI file, a file containing basic information about the module. The file must be named `module.ini` and be saved in your module's `config/` directory.
@@ -56,7 +52,11 @@ module_link  = "http://my-organization.com/my-module"
 author_link  = "http://my-organization.com"
 ```
 
-## Making a Module Configurable
+## Module.php
+
+The Module.php file is required. It provides the methods needed to integrate your custom functionality with Omeka S.
+
+### Making a Module Configurable
 
 To enable module configuration, remember to set `configurable = true` in config/module.ini and use the `getConfigForm()` and `handleConfigForm()` methods in your module class, like below:
 
@@ -93,7 +93,7 @@ class Module extends AbstractModule
 }
 ```
 
-## Attaching to Omeka Events
+### Attaching to Omeka Events
 
 Extending functionality is largely a matter of attaching listeners to events that Omeka fires at critical times. A list of events and where they're fired is found [here](Events (Server)). Use the `attachListeners` method in your module class, like below:
 
