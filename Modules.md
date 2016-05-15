@@ -56,11 +56,12 @@ module_link  = "http://my-organization.com/my-module"
 author_link  = "http://my-organization.com"
 ```
 
-## Make a Module Configurable
+## Making a Module Configurable
 
 To enable module configuration, remember to set `configurable = true` in config/module.ini and use the `getConfigForm()` and `handleConfigForm()` methods in your module class, like below:
 
 ```php
+use Omeka\Module\AbstractModule;
 use Zend\View\Model\ViewModel;
 use Zend\Mvc\Controller\AbstractController;
 
@@ -88,6 +89,37 @@ class Module extends AbstractModule
     public function handleConfigForm(AbstractController $controller)
     {
         return true;
+    }
+}
+```
+
+## Attaching to Omeka Events
+
+Extending functionality is largely a matter of attaching to events that Omeka fires at critical times.
+
+```php
+use Omeka\Module\AbstractModule;
+use Zend\EventManager\Event;
+use Zend\EventManager\SharedEventManagerInterface;
+
+class Module extends AbstractModule
+{
+    /** Module body **/
+
+    /**
+     * Attach listeners to events.
+     *
+     * @param SharedEventManagerInterface $sharedEventManager
+     */
+    public function attachListeners(SharedEventManagerInterface $sharedEventManager)
+    {
+        $sharedEventManager->attach(
+            'Omeka\Controller\Admin\Item', // Identifier(s) for event emitting component(s)
+            'view.show.after', // Event name(s)
+            function (Event $event) {
+                // Do something during the `view.show.after` event for a `Omeka\Controller\Admin\Item`.
+            }
+        );
     }
 }
 ```
