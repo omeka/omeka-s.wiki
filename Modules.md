@@ -95,7 +95,7 @@ class Module extends AbstractModule
 
 ## Attaching to Omeka Events
 
-Extending functionality is largely a matter of attaching to events that Omeka fires at critical times.
+Extending functionality is largely a matter of attaching listeners to events that Omeka fires at critical times. Use the `attachListeners` method in your module class, like below:
 
 ```php
 use Omeka\Module\AbstractModule;
@@ -114,10 +114,10 @@ class Module extends AbstractModule
     public function attachListeners(SharedEventManagerInterface $sharedEventManager)
     {
         $sharedEventManager->attach(
-            'Omeka\Controller\Admin\Item', // Identifier(s) for event emitting component(s)
-            'view.show.after', // Event name(s)
-            function (Event $event) {
-                // Do something during the `view.show.after` event for a `Omeka\Controller\Admin\Item`.
+            'Omeka\Controller\Admin\Item', // identifier(s) for event emitting component(s)
+            'view.show.after', // event name(s)
+            function (Event $event) { // any callback
+                // do something during the `view.show.after` event for a `Omeka\Controller\Admin\Item`
             }
         );
     }
