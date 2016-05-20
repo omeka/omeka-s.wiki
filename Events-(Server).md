@@ -183,6 +183,10 @@ Triggered when creating the section navigation for add pages. To add a section n
 
 Triggered when creating the section navigation for edit pages. To add a section navigation item, modify the **section_nav** parameter and set it back to the event using `setParam('section_nav', $sectionNav)`.
 
+## view.advanced_search
+
+* Triggered after advanced search form markup, within the advanced search partial script.
+
 # Miscellaneous Events
 
 ## site_settings.form
