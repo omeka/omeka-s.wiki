@@ -200,3 +200,9 @@ Triggered in the site admin settings action. Use the event's `getTarget()` to ge
 * **registered_names**: An array of registered names.
 
 Triggered when getting the registered names of certain Omeka services (using `getRegisteredNames()`). Use the event's `getTarget()` to get the service plugin manager. To filter the names, listeners may modify the `registered_names` parameter and set it back to the event.
+
+## api.context
+
+* **context**: The JSON-LD context array
+
+Triggered when visiting the `api-context` route. To add term definitions to the JSON-LD context, listeners may modify the `context` parameter and set it back to the event.
