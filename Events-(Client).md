@@ -4,6 +4,8 @@
 
 ## o:block-added
 
+## o:form-loaded
+
 ## o:before-form-unload
 
 ## o:expanded
