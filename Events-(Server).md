@@ -185,6 +185,9 @@ Triggered when creating the section navigation for edit pages. To add a section 
 
 ## view.advanced_search
 
+* **query**: The current query array, if any
+* **resourceType**: The type of resource being queried (`item`, `itemSet`, or `media`)
+
 * Triggered after advanced search form markup, within the advanced search partial script.
 
 # Miscellaneous Events
