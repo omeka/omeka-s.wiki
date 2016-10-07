@@ -192,6 +192,12 @@ Triggered when creating the section navigation for edit pages. To add a section 
 
 # Miscellaneous Events
 
+## js.translate_strings
+
+* **strings**: An array of strings to be translated
+
+Triggered in the invocation of the jsTranslate view helper.
+
 ## site_settings.form
 
 * **form**: The site settings form.
