@@ -51,7 +51,7 @@ Developers will also be interested in browsing the code for Omeka S modules in t
 
 Omeka uses the following libraries, among others:
 
-* [Zend Framework 2](http://framework.zend.com/)
+* [Zend Framework 3](http://framework.zend.com/)
 * [Doctrine 2](http://www.doctrine-project.org/)
 * [EasyRdf](http://www.easyrdf.org/)
 * [PHPUnit](https://phpunit.de/)
@@ -68,3 +68,5 @@ Omeka uses the following libraries, among others:
 * [Sharing](https://github.com/omeka-s-modules/Sharing)
 * [MetadataBrowse](https://github.com/omeka-s-modules/MetadataBrowse)
 * [FileSideload](https://github.com/omeka-s-modules/FileSideload)
+* [Mapping](https://github.com/omeka-s-modules/Mapping)
+* [Collecting](https://github.com/omeka-s-modules/Collecting)
