@@ -5,7 +5,7 @@ Omeka S is an evolving project. It is a complete rewrite and reimagining of Omek
 
 Omeka S focuses on two core needs:
 
-**Multiple sites with easy IT administration**: Omeka S has been built to address the needs of institutions that want to stand up multiple sites. These might be medium to large GLAM organizations with many subgroups that want to publish their content, or they might be universities with many instructors using Omeka in different pedagogical contexts, or any number of broad uses that call for some centralized IT management that facilitates easy creation of new sites for presentation and interpretation of many resources. A rough analogy to a WordPress networked installation works, but our design will be significantly different from that model.
+**Multiple sites with easy IT administration**: Omeka S has been built to address the needs of institutions that want to stand up multiple sites. These might be medium to large GLAM organizations with many subgroups that want to publish their content, or they might be universities with many instructors using Omeka in different pedagogical contexts, or any number of broad uses that call for some centralized IT management that facilitates easy creation of new sites for presentation and interpretation of many resources. A rough analogy to a WordPress networked installation works, but our design is significantly different from that model.
 
 **Data exchange**: Omeka S emphasizes easy interaction between different data sources. This is most clearly reflected in our use of Linked Open Data principles. Our API functions through JSON-LD, and our metadata entry expands beyond Dublin Core and facilitate using additional vocabularies.
 
@@ -26,7 +26,7 @@ User Roles include: Global Administrator, Site Administrator, Editor, Reviewer, 
 Users may create items, by selecting from the available vocabulary elements for description, and then attaching media if desired. To facilitate easy item description, users may create resource templates that can be reused. Items may be organized into Item Sets for organizational purposes.
 
 ## Sites
-Users can create sites, which are composed of individual pages. Users can then attach items to and other content to the pages. Pages may be nested and arranged to build a custom navigation. [This functionality under current development.]
+Users can create sites, which are composed of individual pages. Users can then attach items and other content to the pages. Pages may be nested and arranged to build a custom navigation. Theme selection and customization happens at the level of the individual site.
 
 ## Relation to Omeka 2
 Omeka Classic (2.x) and Omeka S will exist and be maintained side-by-side for the foreseeable future.
