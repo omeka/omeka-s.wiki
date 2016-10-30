@@ -29,6 +29,8 @@ Specific pages include:
 
 See the [developer documentation repo](https://github.com/omeka/omeka-s-developer).
 
+Developers will also be interested in browsing the code for Omeka S modules in the [modules organization](https://github.com/omeka-s-modules).
+
 ## Releases
 
 Current packaged releases of Omeka S are available on the [releases page](https://github.com/omeka/omeka-s/releases).
@@ -44,14 +46,7 @@ The technology stack requirements for Omeka S move to significantly more contemp
 * MySql 5.5.3+ and the MySQL driver for PDO
 * PHP 5.5+ (the latest stable version preferred) and the PHP extensions for PDO
 
-
-## For Developers
-
-Developer documentation is currently in this GitHub wiki.
-
-Developers will also be interested in browsing the code for Omeka S modules in the [modules organization](https://github.com/omeka-s-modules).
-
-### Libraries Used
+### LibrariesDevelopers will also be interested in browsing the code for Omeka S modules in the [modules organization](https://github.com/omeka-s-modules). Used
 
 Omeka uses the following libraries, among others:
 
