@@ -46,7 +46,7 @@ The technology stack requirements for Omeka S move to significantly more contemp
 * MySql 5.5.3+ and the MySQL driver for PDO
 * PHP 5.5+ (the latest stable version preferred) and the PHP extensions for PDO
 
-### LibrariesDevelopers will also be interested in browsing the code for Omeka S modules in the [modules organization](https://github.com/omeka-s-modules). Used
+### Libraries Used
 
 Omeka uses the following libraries, among others:
 
