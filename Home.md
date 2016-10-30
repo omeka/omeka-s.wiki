@@ -25,6 +25,10 @@ Specific pages include:
 * [Sites](https://github.com/omeka/omeka-s-enduser/blob/master/sites/sites.md)
 * [Settings](https://github.com/omeka/omeka-s-enduser/blob/master/settings.md)
 
+## Developer Documentation
+
+See the [developer documentation repo](https://github.com/omeka/omeka-s-developer).
+
 ## Releases
 
 Current packaged releases of Omeka S are available on the [releases page](https://github.com/omeka/omeka-s/releases).
