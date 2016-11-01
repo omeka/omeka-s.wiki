@@ -1,16 +1,7 @@
 [[Home]]  
 [[What to expect in Omeka S|What-to-expect-in-Omeka-S]]
 
-**Developer Documentation**
-* [[Access Control|Access-Control]]
-* [[API]]
+**Getting Started**
 * [[Configuration]]
-* [[Data Model Migration|Data-Model-Migration]]
-* [[Events (Client)|Events-(Client)]]
-* [[Events (Server)|Events-(Server)]]
-* [[JSON LD Example|JSON-LD-Example]]
 * [[Mapping Omeka S to DPLA|Mapping-Omeka-S-to-DPLA]]
-* [[Modules]]
-* [[Working with SASS and CSS|Working-with-SASS-and-CSS]]
-* [[Development enviornment setup|Development-environment-setup]]
 
