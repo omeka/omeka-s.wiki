@@ -44,7 +44,7 @@ The technology stack requirements for Omeka S move to significantly more contemp
 * Linux
 * Apache
 * MySql 5.5.3+ and the MySQL driver for PDO
-* PHP 5.5+ (the latest stable version preferred) and the PHP extensions for PDO
+* PHP 5.6+ (the latest stable version preferred) and the PHP extensions for PDO
 
 ### Libraries Used
 
