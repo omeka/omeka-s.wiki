@@ -13,17 +13,17 @@ More details about the evolving shape of Omeka S can be found on the ["What to e
 The [End User Documentation](https://github.com/omeka/omeka-s-enduser) has its own [repository](https://github.com/omeka/omeka-s-enduser).
 
 Specific pages include:
-* [Glossary of Omeka S Concepts](https://github.com/omeka/omeka-s-enduser/blob/master/glossary.md)
-* [Admin Dashboard](https://github.com/omeka/omeka-s-enduser/blob/master/admin-dashboard.md)
-* [Items](https://github.com/omeka/omeka-s-enduser/blob/master/content/items.md)
-* [Item Sets](https://github.com/omeka/omeka-s-enduser/blob/master/content/item-sets.md)
-* [Vocabularies](https://github.com/omeka/omeka-s-enduser/blob/master/content/vocabularies.md)
-* [Resource Templates](https://github.com/omeka/omeka-s-enduser/blob/master/content/resource-template.md)
-* [Users](https://github.com/omeka/omeka-s-enduser/blob/master/users.md)
-* [Modules](https://github.com/omeka/omeka-s-enduser/blob/master/modules/modules.md)
-* [Jobs](https://github.com/omeka/omeka-s-enduser/blob/master/jobs.md)
-* [Sites](https://github.com/omeka/omeka-s-enduser/blob/master/sites/sites.md)
-* [Settings](https://github.com/omeka/omeka-s-enduser/blob/master/settings.md)
+* [Glossary of Omeka S Concepts](https://github.com/omeka/omeka-s-enduser/blob/master/docs/glossary.md)
+* [Admin Dashboard](https://github.com/omeka/omeka-s-enduser/blob/master/docs/admin-dashboard.md)
+* [Items](https://github.com/omeka/omeka-s-enduser/blob/master/content/docs/items.md)
+* [Item Sets](https://github.com/omeka/omeka-s-enduser/blob/master/content/docs/item-sets.md)
+* [Vocabularies](https://github.com/omeka/omeka-s-enduser/blob/master/content/docs/vocabularies.md)
+* [Resource Templates](https://github.com/omeka/omeka-s-enduser/blob/master/content/docs/resource-template.md)
+* [Users](https://github.com/omeka/omeka-s-enduser/blob/master/docs/users.md)
+* [Modules](https://github.com/omeka/omeka-s-enduser/blob/master/modules/docs/modules.md)
+* [Jobs](https://github.com/omeka/omeka-s-enduser/blob/master/docs/jobs.md)
+* [Sites](https://github.com/omeka/omeka-s-enduser/blob/master/sites/docs/sites.md)
+* [Settings](https://github.com/omeka/omeka-s-enduser/blob/master/docs/settings.md)
 
 ## Developer Documentation
 
