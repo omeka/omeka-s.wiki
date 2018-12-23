@@ -69,7 +69,7 @@ You can add other configuration options to this list, from [Zend's](http://frame
 * **thumbnailer**: The thumbnailer service, responsible for creating derivative images of files. Included thumbnailers are:
   * `Omeka\File\ImageMagickThumbnailer`: The default. Uses the CLI ImageMagick `convert` command. Requires ImageMagick 6.7.5-1 or newer.
   * `Omeka\File\ImagickThumbnailer`: Uses the ext/imagick PECL extension.
-  * `Omeka\File\GdThumbnailer`: Uses the ext/gd bundled PHP extension. A useful fallback for servers without ImageMagick installed, but much more constrained in the types of input files it can make thumbnails of. 
+  * `Omeka\File\Thumbnailer\Gd`: Uses the ext/gd bundled PHP extension. A useful fallback for servers without ImageMagick installed, but much more constrained in the types of input files it can make thumbnails of. 
 * **thumbnail_types**: The types of thumbnails to create and store, including the strategy and pixels constraint.
 * **thumbnail_options**
   * **imagemagick_dir**: The path to the directory where the ImageMagick command is. Used by the ImageMagickThumbnailer.
