@@ -10,24 +10,11 @@ More details about the evolving shape of Omeka S can be found on the ["What to e
 
 ## End User Information
 
-The [End User Documentation](https://github.com/omeka/omeka-s-enduser) has its own [repository](https://github.com/omeka/omeka-s-enduser).
-
-Specific pages include:
-* [Glossary of Omeka S Concepts](https://github.com/omeka/omeka-s-enduser/blob/master/docs/glossary.md)
-* [Admin Dashboard](https://github.com/omeka/omeka-s-enduser/blob/master/docs/admin-dashboard.md)
-* [Items](https://github.com/omeka/omeka-s-enduser/blob/master/docs/content/items.md)
-* [Item Sets](https://github.com/omeka/omeka-s-enduser/blob/master/docs/content/item-sets.md)
-* [Vocabularies](https://github.com/omeka/omeka-s-enduser/blob/master/docs/content/vocabularies.md)
-* [Resource Templates](https://github.com/omeka/omeka-s-enduser/blob/master/docs/content/resource-template.md)
-* [Users](https://github.com/omeka/omeka-s-enduser/blob/master/users.md)
-* [Modules](https://github.com/omeka/omeka-s-enduser/blob/master/modules/modules.md)
-* [Jobs](https://github.com/omeka/omeka-s-enduser/blob/master/jobs.md)
-* [Sites](https://github.com/omeka/omeka-s-enduser/blob/master/sites/sites.md)
-* [Settings](https://github.com/omeka/omeka-s-enduser/blob/master/settings.md)
+The [End User Documentation](https://github.com/omeka/omeka-s-enduser) has its own [section](https://omeka.org/s/docs/user-manual/) on the Omeka S site.
 
 ## Developer Documentation
 
-See the [developer documentation repo](https://github.com/omeka/omeka-s-developer).
+See the [developer documentation](https://omeka.org/s/docs/developer/).
 
 Developers will also be interested in browsing the code for Omeka S modules in the [modules organization](https://github.com/omeka-s-modules).
 
@@ -45,6 +32,7 @@ The technology stack requirements for Omeka S move to significantly more contemp
 * Apache
 * MySql 5.5.3+ and the MySQL driver for PDO
 * PHP 5.6+ (the latest stable version preferred) and the PHP extensions for PDO
+* Optional, to create thumbnails: ImageMagick version 6.7.5 or greater, the PHP imagick extension, or the PHP gd extension
 
 ### Libraries Used
 
@@ -58,14 +46,4 @@ Omeka uses the following libraries, among others:
 
 ## Modules
 
-* [Custom Vocab](https://github.com/omeka-s-modules/CustomVocab)
-* [CSVImport](https://github.com/omeka-s-modules/CSVImport)
-* [Omeka2Importer](https://github.com/omeka-s-modules/Omeka2Importer)
-* [FedoraConnector](https://github.com/omeka-s-modules/FedoraConnector)
-* [DSpaceConnector](https://github.com/omeka-s-modules/DspaceConnector)
-* [ZoteroImport](https://github.com/omeka-s-modules/ZoteroImport)
-* [Sharing](https://github.com/omeka-s-modules/Sharing)
-* [MetadataBrowse](https://github.com/omeka-s-modules/MetadataBrowse)
-* [FileSideload](https://github.com/omeka-s-modules/FileSideload)
-* [Mapping](https://github.com/omeka-s-modules/Mapping)
-* [Collecting](https://github.com/omeka-s-modules/Collecting)
+Modules are available through the [Omeka S add-ons directory](https://omeka.org/s/modules/).
