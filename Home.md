@@ -1,12 +1,8 @@
 # Omeka S
 
-As many of you know, we at the Roy Rosenzweig Center for History and New Media have been busy working on the next generation of Omeka, Omeka S.
+Omeka S is different from Omeka Classic (aka, the 3.x series) in several respects, both in conception and in technology stack. 
 
-Omeka S is different from Omeka Classic (aka, the 2.x series) in several respects, both in conception and in technology stack. 
-
-The two primary conceptual differences are that 1) it aims to be ‘multisite’, fitting the needs of institutions that need to deploy many Omeka sites from one installation, and 2) it aims to have better interoperability with other systems, such as Fedora, DSpace, and Linked Open Data.
-
-More details about the evolving shape of Omeka S can be found on the ["What to expect in Omeka S" page](https://github.com/omeka/omeka-s/wiki/What-to-expect-in-Omeka-S) and in the [README file](https://github.com/omeka/omeka-s/blob/develop/README.md).
+The severa; primary conceptual differences are that 1) it aims to be ‘multisite’, fitting the needs of institutions that need to deploy many Omeka sites from one installation, 2)the platform is designed to make the publication of linked data easy, and 3) it aims to have better interoperability with other systems, such as Fedora, DSpace, and data repositories.
 
 ## End User Information
 
@@ -29,14 +25,17 @@ The technology stack requirements for Omeka S move to significantly more contemp
 
 ### Requirements
 * Linux
-* Apache
-* MySql 5.5.3+ and the MySQL driver for PDO
-* PHP 5.6+ (the latest stable version preferred) and the PHP extensions for PDO
-* Optional, to create thumbnails: ImageMagick version 6.7.5 or greater, the PHP imagick extension, or the PHP gd extension
+* [Apache](https://www.apache.org/) (with [AllowOverride](https://httpd.apache.org/docs/2.4/mod/core.html#allowoverride) set to "All" and [mod_rewrite](http://httpd.apache.org/docs/current/mod/mod_rewrite.html) enabled)
+* [MySQL](https://www.mysql.com/) 5.7.9+ (or [MariaDB](https://mariadb.org/) 10.2.6+)
+* [PHP](https://www.php.net/) 7.4+ (latest stable version preferred, with [PDO](http://php.net/manual/en/intro.pdo.php), [pdo_mysql](http://php.net/manual/en/ref.pdo-mysql.php), and [xml](http://php.net/manual/en/intro.xml.php) extensions installed)
+
+#### Generating thumbnails
+
+The default library for generating thumbnails is [ImageMagick](https://imagemagick.org/index.php), at least version 6.7.5. Older versions will not correctly produce thumbnails. For alternative thumbnail options, see the [user manual](https://omeka.org/s/docs/user-manual/configuration/#thumbnails).
 
 ### Libraries Used
 
-Omeka uses the following libraries, among others:
+Omeka S uses the following libraries, among others:
 
 * [Zend Framework 3](http://framework.zend.com/)
 * [Doctrine 2](http://www.doctrine-project.org/)
